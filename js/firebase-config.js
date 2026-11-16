@@ -22,3 +22,14 @@ const FIREBASE_CONFIG = {
   messagingSenderId: "247558714606",
   appId: "1:247558714606:web:15e7a9e54adf0a08ba2fff"
 };
+
+/* App Check – blocks automated spam and scripts (see js/firebase.js and README.md, "App Check").
+   Same reCAPTCHA Enterprise site key as the visitor app: both apps are the same
+   Firebase web app (same appId). It's public too – fine to commit.
+   The key's list of websites must include silage-day-team.web.app and
+   silage-day-team.firebaseapp.com, or this app can't reach the database.
+   Leave siteKey "" and App Check stays off. */
+const APPCHECK_CONFIG = {
+  provider: "enterprise",
+  siteKey: "6Lcr4yEuAAAAAGqY7Fpbo56K_QKBH0wvPVHB8mxE"  // reCAPTCHA Enterprise, shared with silage-day-visitor
+};

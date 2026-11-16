@@ -224,3 +224,9 @@
 .rev-list li { background: var(--light); border-radius: 8px; padding: 6px 10px; }
 .ask-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-top: 4px; }
 .ask-row .btn { margin: 0; width: auto; text-decoration: none; }
+
+/* Google's floating "protected by reCAPTCHA" badge (App Check) would sit over the
+   page, so it's hidden and Google's wording is shown at the bottom instead
+   (js/firebase.js, showRecaptchaNote). */
+.grecaptcha-badge { visibility: hidden; }
+.recaptcha-note { margin: 24px 16px 16px; font-size: 0.8rem; color: var(--muted, #666); text-align: center; }

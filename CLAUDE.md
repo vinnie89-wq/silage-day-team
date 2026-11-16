@@ -14,7 +14,7 @@
 
 ## App Check
 
-- Planned (stage 2): reCAPTCHA Enterprise App Check, the same way as `silage-day-visitor`, using the same site key. Console step first: add `silage-day-team.web.app` and `silage-day-team.firebaseapp.com` to the key's websites, or the hub can't reach the database.
+- App Check with reCAPTCHA Enterprise is on (`js/firebase.js`), using the same site key as `silage-day-visitor`. The key's websites must include `silage-day-team.web.app` and `silage-day-team.firebaseapp.com`, or the hub can't reach the database.
 - Do not switch on enforcement until Rhys agrees.
 
 ## How to work with Rhys

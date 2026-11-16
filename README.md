@@ -48,6 +48,22 @@ From this folder on the iMac:
 Always `--only hosting`. This repo never deploys Firestore rules – they live in, and are
 deployed only from, `silage-day-visitor`. (`firebase.json` here has no rules section on purpose.)
 
+## App Check (blocks scripts that aren't this website)
+
+Every request to Firebase carries an invisible reCAPTCHA Enterprise token proving it came
+from this website. It uses the **same site key as the visitor app** (both are the same
+Firebase web app), set in `js/firebase-config.js`; the code is in `js/firebase.js`.
+
+- The key's list of websites (Google Cloud console → Security → reCAPTCHA → the key) must
+  include `silage-day-team.web.app` and `silage-day-team.firebaseapp.com`, or the hub can't
+  reach the database.
+- Testing: `localhost` on the iMac works as normal. On the home Wi-Fi address (192.168…)
+  use a debug token – see the visitor app's README, "App Check". Never commit a debug token.
+- Google's badge is hidden (`css/team.css`), so its required wording is added at the bottom
+  of each page.
+- Enforcement (Firebase → App Check → APIs → Cloud Firestore → Enforce) is project-wide and
+  is Rhys's decision.
+
 ## Making changes
 
 Same as the visitor app: when you change a CSS or JS file, bump the `?v=` number on every link to it
