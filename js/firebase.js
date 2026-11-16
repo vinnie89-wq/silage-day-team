@@ -4,8 +4,8 @@
    TEAM HUB version. It starts Firebase under its own name
    ("team"), so the organisers' Google sign-in and the copy of
    team data saved on a device are kept completely apart from
-   the visitor app – even though both apps live on the same
-   web address (vinnie89-wq.github.io).
+   the visitor app. (The two now have separate web addresses
+   too: silage-day-team.web.app and silage-day-visitor.web.app.)
 
    It also keeps a copy of what it has read on the phone, so
    things show quickly next time and work better with poor

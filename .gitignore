@@ -1,0 +1,5 @@
+# Mac folder settings files
+.DS_Store
+
+# Firebase tool cache (made by deploy)
+.firebase/

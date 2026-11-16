@@ -855,8 +855,8 @@ function showTools() {
       t("raffle.html", "🎁", "Raffle", "Prizes, tickets sold, the draw and the raffle record") +
       t("sponsors.html", "🤝", "Sponsors", "Track sponsors from first contact to paid; logos, fields and offers in the app") +
       t("photos.html", "📷", "Approve photos", "Check visitors' photos before they appear") +
-      t("https://vinnie89-wq.github.io/silage-day-visitor/map.html?preview=1", "⏱️", "Preview the show day", "The visitor app with a time slider – try it at 14:40") +
-      t("https://vinnie89-wq.github.io/silage-day-visitor/", "📱", "Open the visitor app", "As visitors see it") +
+      t("https://silage-day-visitor.web.app/map.html?preview=1", "⏱️", "Preview the show day", "The visitor app with a time slider – try it at 14:40") +
+      t("https://silage-day-visitor.web.app/", "📱", "Open the visitor app", "As visitors see it") +
     '</ul><h2 class="admin-h">Behind the scenes</h2><ul class="doc-list">' +
       t("https://console.firebase.google.com/project/silage-day/firestore/databases/-default-/data", "🔥", "Firebase database", "Registrations, payments, news and photos – the raw data") +
       t("https://github.com/vinnie89-wq/silage-day-visitor", "🐙", "Visitor app code (GitHub)", "Where changes to the visitor app are made") +

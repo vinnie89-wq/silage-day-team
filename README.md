@@ -1,7 +1,8 @@
 # Pembrokeshire Silage Day – Team hub
 
 The organising team's app for Pembrokeshire Silage Day (Saturday 11 September 2027).
-**Live at:** https://vinnie89-wq.github.io/silage-day-team/ – install it on your phone
+**Live at:** https://silage-day-team.web.app (Firebase Hosting site `silage-day-team` in the
+"Silage Day" Firebase project) – install it on your phone
 (Share → Add to Home Screen on iPhone; Install on Android).
 
 It's a separate app from the **visitor app** (https://github.com/vinnie89-wq/silage-day-visitor)
@@ -17,8 +18,7 @@ it to anyone not on the list. The list (and all the rules) live in the visitor a
 `silage-day-visitor/firebase/firestore.rules` → `isOrganiser()`. Add someone's Google email there
 and paste/publish the rules in Firebase → Firestore → Rules.
 
-This code is public (needed for free GitHub Pages) but contains no private information – no
-document links, names or figures. Those are all in Firebase.
+The code contains no private information – no names, contacts or figures. Those are all in Firebase.
 
 ## What's in it
 
@@ -38,6 +38,15 @@ Code: `js/team.js` (the hub), `js/firebase.js` (the shared Firebase connection),
 Firebase collections used: `meetings`, `actions`, `teamDocs` (hub), `news` (news page),
 `pending`, `full`, `gallery` (photos page), `config/facts` (key facts), `config/raffle`, `rafflePrizes`,
 `raffleSales`, `raffleCosts`, `raffleDraws` (raffle page), and it reads `registrations` and `checkins` for the dashboard.
+
+## Publishing (Firebase Hosting)
+
+From this folder on the iMac:
+
+    npx firebase-tools deploy --only hosting
+
+Always `--only hosting`. This repo never deploys Firestore rules – they live in, and are
+deployed only from, `silage-day-visitor`. (`firebase.json` here has no rules section on purpose.)
 
 ## Making changes
 
