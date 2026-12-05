@@ -853,7 +853,7 @@ function showTools() {
       t("facts.html", "📌", "Key facts", "Date, times, venue, charities, entry and raffle prices – from the key assumptions register") +
       t("https://silage-day-organiser.web.app/news", "📣", "News and alerts (organiser app)", "News is written in the organiser app now (admins): posts, urgent alerts and alerts on visitors’ phones") +
       t("raffle.html", "🎁", "Raffle", "Prizes, tickets sold, the draw and the raffle record") +
-      t("sponsors.html", "🤝", "Sponsors", "Track sponsors from first contact to paid; logos, fields and offers in the app") +
+      t("https://silage-day-organiser.web.app/sponsors", "🤝", "Sponsors (organiser app)", "Sponsors are kept in the organiser app now (admins): the tracker, logos, fields and offers") +
       t("photos.html", "📷", "Approve photos", "Check visitors' photos before they appear") +
       t("https://silage-day-visitor.web.app/map.html?preview=1", "⏱️", "Preview the show day", "The visitor app with a time slider – try it at 14:40") +
       t("https://silage-day-visitor.web.app/", "📱", "Open the visitor app", "As visitors see it") +
