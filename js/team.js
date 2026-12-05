@@ -204,7 +204,7 @@ function showDashboard() {
     '</div></section>' +
     '<section class="card"><h2>📷 Photos and 📣 news</h2>' + (s ?
       '<div class="dash-grid">' + tile(s.photos, "photos waiting", "photos.html", s.photos > 0) +
-        tile(s.newsLive, "news posts live", "news.html") + tile(s.newsScheduled, "scheduled", "news.html") + '</div>' +
+        tile(s.newsLive, "news posts live", "https://silage-day-organiser.web.app/news") + tile(s.newsScheduled, "scheduled", "https://silage-day-organiser.web.app/news") + '</div>' +
       (s.latest ? '<p class="muted">Latest: ' + esc(s.latest) + '</p>' : '')
       : '<p class="muted">Loading…</p>') + '</section>' +
     (s && s.errors.length ? '<p class="form-error">Couldn\'t load: ' + s.errors.join(", ") + '. Check the security rules include the team hub section.</p>' : '') +
@@ -851,7 +851,7 @@ function showTools() {
   hub.innerHTML = '<h1 class="page-title">Tools</h1>' +
     '<h2 class="admin-h">Visitor app</h2><ul class="doc-list">' +
       t("facts.html", "📌", "Key facts", "Date, times, venue, charities, entry and raffle prices – from the key assumptions register") +
-      t("news.html", "📣", "Post news and alerts", "Write, schedule and edit news; urgent alerts on the day") +
+      t("https://silage-day-organiser.web.app/news", "📣", "News and alerts (organiser app)", "News is written in the organiser app now (admins): posts, urgent alerts and alerts on visitors’ phones") +
       t("raffle.html", "🎁", "Raffle", "Prizes, tickets sold, the draw and the raffle record") +
       t("sponsors.html", "🤝", "Sponsors", "Track sponsors from first contact to paid; logos, fields and offers in the app") +
       t("photos.html", "📷", "Approve photos", "Check visitors' photos before they appear") +
