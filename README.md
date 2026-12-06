@@ -24,7 +24,7 @@ The code contains no private information – no names, contacts or figures. Thos
 
 | Page | What it does |
 |---|---|
-| `index.html` | **Dashboard** (with the **Plan**: the critical path and Gantt chart, worked out live by `js/gantt.js` from the `gantt` tasks – tap a task for its dates, what it waits for, its actions; mark it done or change its duration and the plan recalculates), (registrations, payments, next meeting, actions, photos waiting, news), **Meetings**, **Actions** (shared tracker), **Documents** (plan links; Import), **Tools** |
+| `index.html` | **Dashboard** (registrations, payments, photos waiting, news), **Meetings** and **Actions** (**retired 6 December 2026**: the plan, actions, meetings and revisions are kept in the organiser app now, with the Google Sheet "Plan and actions" kept in step; these tabs just link there), **Documents** (plan links; Import), **Tools** |
 | `news.html` | **Retired 5 December 2026**: news is written in the organiser app now (News and alerts). This page just links there. |
 | `photos.html` | Approve or reject visitors' photos before they appear in the visitor app. |
 | `facts.html` | **Key facts** – the date, hours, venue, charities, entry prices and raffle details the visitor app shows. Each box carries its ID from the *Key assumptions and details* register (the master copy): change the register first, then here, and every page of the visitor app updates. Saved as `config/facts`. |
@@ -33,9 +33,9 @@ The code contains no private information – no names, contacts or figures. Thos
 
 Code: `js/team.js` (the hub), `js/firebase.js` (the shared Firebase connection), `js/firebase-config.js`
 (project settings – not secret), `css/style.css` (copied from the visitor app so both look alike) and
-`css/team.css`.
+`css/team.css`. `js/gantt.js` is no longer loaded (the plan moved); it's kept for its history.
 
-Firebase collections used: `meetings`, `actions`, `teamDocs` (hub), `news` (news page),
+Firebase collections used: `teamDocs` (hub; it reads one `meetings` line to check you're an organiser), `news` (news page),
 `pending`, `full`, `gallery` (photos page), `config/facts` (key facts), `config/raffle`, `rafflePrizes`,
 `raffleSales`, `raffleCosts`, `raffleDraws` (raffle page), and it reads `registrations` and `checkins` for the dashboard.
 
